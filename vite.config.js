@@ -12,6 +12,9 @@ export default defineConfig({
     outDir: 'dist',
     assetsDir: 'assets',
     sourcemap: false,
-    minify: 'esbuild'
+    minify: 'esbuild',
+    rollupOptions: {
+      input: './index.html'   // 🔥 ADD THIS LINE
+    }
   }
 })
